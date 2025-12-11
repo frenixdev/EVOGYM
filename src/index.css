@@ -47,13 +47,24 @@ body {
   --color-theme-surface: theme(--color-rose-400);
   --color-theme-text: theme(--color-zinc-900);
   --color-theme-active-text: theme(--color-white);
-
+  /* ? Shadows  */
+    --shadow-sm:
+    inset 0 1px 2px #ffffff30, 0 1px 2px #00000030, 0 2px 2px #00000015;
+  --shadow-md:
+    inset 0 1px 2px #ffffff50, 0 2px 4px #00000030, 0 4px 8px #00000015;
+  --shadow-lg:
+    inset 0 1px 2px #ffffff70, 0 4px 6px #00000030, 0 6px 10px #00000015;
+    /* ? Borders */
+    --color-border: theme(--color-zinc-300);
 }
+
+
+
 body.dark{
   color: white;
     /* ? page */
   --color-section: theme(--color-zinc-900) ;
-  --color-page: theme(--color-rose-50);
+  --color-page: theme(--color-zinc-800);
   --color-card: theme(--color-white);
     /*? theme button */
   --color-theme-bg: theme(--color-zinc-800);
@@ -66,4 +77,7 @@ body.dark{
   --color-muted: theme(--color-zinc-500);
   --color-disabled : theme(--color-zinc-400);
   --color-inverted: theme(--color-white);
+
+    --color-border: theme(--color-zinc-600);
+
 }

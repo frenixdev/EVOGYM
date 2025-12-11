@@ -1,10 +1,12 @@
 import PrimaryButton from "@/components/common/CTAbutton";
-
-const CallToAction = () => {
+interface Props{
+  className : string;
+}
+const CallToAction = ({className }: Props) => {
   return (
-    <div>
-      <PrimaryButton type="primary">Join us now</PrimaryButton>
-      <PrimaryButton type="secondary">Join us now</PrimaryButton>
+    <div className={`${className} `}>
+      <PrimaryButton type="secondary"> Sign In</PrimaryButton>
+      <PrimaryButton type="primary">Become a Member</PrimaryButton>
     </div>
   );
 };

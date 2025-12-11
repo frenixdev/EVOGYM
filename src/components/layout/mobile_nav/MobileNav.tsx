@@ -4,6 +4,7 @@ import { RxCross1, RxHamburgerMenu } from "react-icons/rx";
 import ListItems from "./ListItems";
 import type { Variants } from "motion/react";
 import ThemeMode from "./ThemeMode";
+import CallToAction from "../../ui/CallToAction";
 
 const container: Variants = {
   hidden: {
@@ -51,6 +52,7 @@ const MobileNav = ({className}: props) => {
             className="fixed top-0 right-0 pt-20 bottom-0 flex w-1/2 flex-col gap-5 bg-section py-10 px-5 shadow sm:w-1/3"
           >
             <ThemeMode/>
+            <CallToAction className="w-full grid  gap-3"/>
             <ListItems />
           </motion.nav>
         )}
