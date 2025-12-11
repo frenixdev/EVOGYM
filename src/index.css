@@ -1,0 +1,69 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+NO:wght@100..400&display=swap");
+@import "tailwindcss";
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+@theme {
+  /* ? primary colors */
+  --color-primary: theme(--color-rose-600);
+  --color-primary-hover: theme(--color-rose-700);
+  --color-primary-text: theme(--color-rose-950) ;
+  --color-primary-soft: theme(--color-rose-50);
+  --color-primary-border: theme(--color-rose-300);
+
+  /* ? page */
+  --color-section: theme(--color-rose-100) ;
+  --color-page: theme(--color-rose-50);
+  --color-card: theme(--color-white);
+  /* ? secondary colors */
+  --color-secondary-400: #ffcd58;
+  --color-secondary-500: #ffc132;
+
+  /* ? Text colors */
+  --color-heading: theme(--color-zinc-900);
+  --color-para: theme(--color-zinc-600);
+  --color-muted: theme(--color-zinc-500);
+  --color-disabled : theme(--color-zinc-400);
+  --color-inverted: theme(--color-white);
+
+  /* ?  gray colors */
+  --color-gray-20: #f8f4eb;
+  --color-gray-50: #efe6e6;
+  --color-gray-100: #dfcccc;
+  --color-gray-500: #5e0000;
+
+  /*? Fonts  */
+  --font-monstserrat: "Montserrat", "sans-serif";
+  --font-dmsans: "DM sans", "sans-serif";
+  --font-inter: "Inter", "sans-serif";
+  --font-playwrite: "Playwrite No", "sans-serif";
+
+  /*? theme button */
+  --color-theme-bg: theme(--color-zinc-50);
+  --color-theme-surface: theme(--color-rose-400);
+  --color-theme-text: theme(--color-zinc-900);
+  --color-theme-active-text: theme(--color-white);
+
+}
+body.dark{
+  color: white;
+    /* ? page */
+  --color-section: theme(--color-zinc-900) ;
+  --color-page: theme(--color-rose-50);
+  --color-card: theme(--color-white);
+    /*? theme button */
+  --color-theme-bg: theme(--color-zinc-800);
+  --color-theme-surface: theme(--color-zinc-600);
+  --color-theme-text: theme(--color-zinc-400);
+  --color-theme-active-text: theme(--color-white);
+    /* ? Text colors */
+  --color-heading: theme(--color-zinc-50);
+  --color-para: theme(--color-zinc-100);
+  --color-muted: theme(--color-zinc-500);
+  --color-disabled : theme(--color-zinc-400);
+  --color-inverted: theme(--color-white);
+}
